@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - HackMate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="card form-card">
+        <div class="page-header" style="text-align: center;">
+          <h1>Join HackMate</h1>
+          <p>Create your student profile to discover teammates across Delhi/NCR.</p>
+        </div>
+
+        <div class="alert" id="alertBox"></div>
+
+        <form id="registerForm">
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="e.g. Aarav Sharma" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">College Email *</label>
+              <input type="email" id="email" placeholder="you@college.edu" required />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password *</label>
+              <input type="password" id="password" placeholder="At least 6 characters" minlength="6" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="college">College (Delhi/NCR) *</label>
+              <select id="college" required></select>
+            </div>
+
+            <div class="form-group">
+              <label for="course">Course</label>
+              <input type="text" id="course" placeholder="e.g. B.Tech CSE" />
+            </div>
+
+            <div class="form-group">
+              <label for="year">Year</label>
+              <select id="year">
+                <option value="">Select year</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+                <option value="PG / Masters">PG / Masters</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="role">Primary Role</label>
+              <select id="role">
+                <option value="Developer">Developer</option>
+                <option value="Designer">Designer</option>
+                <option value="AI/ML">AI/ML</option>
+                <option value="Presenter">Presenter</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="skills">Skills (comma-separated)</label>
+              <input type="text" id="skills" placeholder="e.g. React, Node.js, Python, Figma" />
+              <span class="helper-text">Separate each skill with a comma.</span>
+            </div>
+
+            <div class="form-group full">
+              <label for="bio">Short Bio</label>
+              <textarea id="bio" placeholder="What kind of hackathons or projects are you excited to build?"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="github">GitHub URL</label>
+              <input type="text" id="github" placeholder="https://github.com/username" />
+            </div>
+
+            <div class="form-group">
+              <label for="linkedin">LinkedIn URL</label>
+              <input type="text" id="linkedin" placeholder="https://linkedin.com/in/username" />
+            </div>
+          </div>
+
+          <div class="toggle-row">
+            <div>
+              <strong>Looking for a team</strong>
+              <div class="helper-text">Let others know you are open to joining a hackathon or project team.</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="lookingForTeam" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Create Account</button>
+        </form>
+
+        <p style="text-align: center; margin-top: 1.25rem; color: var(--muted); font-size: 0.925rem;">
+          Already have an account? <a href="login.html">Login here</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">HackMate</div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

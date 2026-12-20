@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard (Coming Soon) - HackMate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="card coming-soon">
+        <span class="status-pill">Coming Soon</span>
+        <h1>My Dashboard</h1>
+        <p>
+          Your personal workspace for managing team requests and accepted hackathon teammates is coming soon.
+        </p>
+        <ul>
+          <li>View and manage posts you created</li>
+          <li>Accept or reject incoming join requests</li>
+          <li>Track the status of join requests you sent</li>
+          <li>See teammate contact details once accepted</li>
+        </ul>
+        <a href="profile.html" class="btn btn-primary">Go to My Profile</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">HackMate</div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script>
+    renderNavbar('dashboard');
+  </script>
+</body>
+</html>

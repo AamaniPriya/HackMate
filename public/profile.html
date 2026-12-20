@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile - HackMate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-header">
+        <h1>My Profile</h1>
+        <p>Keep your skills and role updated so teammates can find you easily.</p>
+      </div>
+
+      <div class="profile-layout">
+        <!-- Live Preview Card -->
+        <aside class="card" id="profilePreview">
+          <div class="avatar" id="previewAvatar">HM</div>
+          <h2 id="previewName" style="font-size: 1.25rem;">Loading...</h2>
+          <p class="teammate-meta" id="previewCollege"></p>
+          <p class="teammate-meta" id="previewCourseYear"></p>
+
+          <div class="badge-row" style="margin: 0.85rem 0;">
+            <span class="badge badge-role" id="previewRole">Developer</span>
+            <span class="badge badge-open" id="previewStatus">Looking for team</span>
+          </div>
+
+          <p class="teammate-bio" id="previewBio" style="-webkit-line-clamp: unset; margin-bottom: 0.85rem;"></p>
+
+          <div class="skill-list" id="previewSkills" style="margin-bottom: 1rem;"></div>
+
+          <div class="social-links" id="previewLinks"></div>
+        </aside>
+
+        <!-- Edit Form -->
+        <section class="card">
+          <h2 style="font-size: 1.2rem; margin-bottom: 1rem;">Edit Profile</h2>
+          <div class="alert" id="alertBox"></div>
+
+          <form id="profileForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email (read-only)</label>
+                <input type="email" id="email" readonly />
+              </div>
+
+              <div class="form-group full">
+                <label for="college">College (Delhi/NCR) *</label>
+                <select id="college" required></select>
+              </div>
+
+              <div class="form-group">
+                <label for="course">Course</label>
+                <input type="text" id="course" placeholder="e.g. B.Tech CSE" />
+              </div>
+
+              <div class="form-group">
+                <label for="year">Year</label>
+                <select id="year">
+                  <option value="">Select year</option>
+                  <option value="1st Year">1st Year</option>
+                  <option value="2nd Year">2nd Year</option>
+                  <option value="3rd Year">3rd Year</option>
+                  <option value="4th Year">4th Year</option>
+                  <option value="PG / Masters">PG / Masters</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="role">Primary Role</label>
+                <select id="role">
+                  <option value="Developer">Developer</option>
+                  <option value="Designer">Designer</option>
+                  <option value="AI/ML">AI/ML</option>
+                  <option value="Presenter">Presenter</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="skills">Skills (comma-separated)</label>
+                <input type="text" id="skills" placeholder="e.g. JavaScript, React, Figma, Python" />
+                <span class="helper-text">Separate each skill with a comma.</span>
+              </div>
+
+              <div class="form-group full">
+                <label for="bio">Bio</label>
+                <textarea id="bio" placeholder="Share your interests, strengths, and hackathon goals..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="github">GitHub URL</label>
+                <input type="text" id="github" placeholder="https://github.com/username" />
+              </div>
+
+              <div class="form-group">
+                <label for="linkedin">LinkedIn URL</label>
+                <input type="text" id="linkedin" placeholder="https://linkedin.com/in/username" />
+              </div>
+            </div>
+
+            <div class="toggle-row">
+              <div>
+                <strong>Looking for a team</strong>
+                <div class="helper-text">Show an active badge on your teammate card.</div>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="lookingForTeam" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <button type="submit" class="btn btn-primary" id="saveBtn">Save Changes</button>
+              <a href="teammates.html" class="btn btn-outline">Browse Teammates</a>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">HackMate</div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

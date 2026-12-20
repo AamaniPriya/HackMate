@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teammates - HackMate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-header">
+        <h1>Teammates</h1>
+        <p>Browse student profiles from colleges across Delhi/NCR.</p>
+      </div>
+
+      <div class="alert" id="alertBox"></div>
+      <div class="results-info" id="resultsInfo">Loading students...</div>
+      <div class="grid grid-3" id="teammatesGrid"></div>
+    </div>
+  </main>
+
+  <!-- Simple Student Details Modal -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+      <div id="modalContent">Loading profile...</div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">HackMate</div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/teammates.js"></script>
+</body>
+</html>
