@@ -3,7 +3,7 @@
 HackMate helps college students find teammates for hackathons and projects based on their skills and cross-functional roles (**Developer, Designer, AI/ML, Presenter**).
 
 ## Tech Stack
-- **Frontend:** Plain HTML, CSS, vanilla JavaScript (white & blue theme via CSS variables)
+- **Frontend:** Plain HTML, CSS, vanilla JavaScript 
 - **Backend:** Node.js + Express.js
 - **Database:** MongoDB + Mongoose
 - **Auth:** JWT (`jsonwebtoken`) + `bcryptjs`
