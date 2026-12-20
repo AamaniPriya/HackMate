@@ -1,6 +1,6 @@
 # HackMate
 
-HackMate helps college students in **Delhi/NCR** find teammates for hackathons and projects based on their skills and cross-functional roles (**Developer, Designer, AI/ML, Presenter**).
+HackMate helps college students find teammates for hackathons and projects based on their skills and cross-functional roles (**Developer, Designer, AI/ML, Presenter**).
 
 ## Tech Stack
 - **Frontend:** Plain HTML, CSS, vanilla JavaScript (white & blue theme via CSS variables)
